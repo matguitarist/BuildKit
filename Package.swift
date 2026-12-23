@@ -8,9 +8,9 @@ let package = Package(
         .library(name: "BuildKit", targets: ["BuildKit"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/matguitarist/ProcessKit", from: "0.4.0"),
-        .package(url: "https://github.com/matguitarist/ArchiveKit", from: "0.3.2"),
-        .package(url: "https://github.com/matguitarist/DownloadKit", from: "0.4.0"),
+        .package(url: "https://github.com/matguitarist/ProcessKit", from: "0.5.0"),
+        .package(url: "https://github.com/matguitarist/ArchiveKit", from: "0.4.0"),
+        .package(url: "https://github.com/matguitarist/DownloadKit", from: "0.5.0"),
     ],
     targets: [
         .target(
